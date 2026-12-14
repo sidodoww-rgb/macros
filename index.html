@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17191c">
+<title>Macros</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <button class="nav-d" id="prev" aria-label="Jour précédent">‹</button>
+    <div class="ttl"><small id="sub"></small><h1 id="ttl">Aujourd'hui</h1></div>
+    <button class="nav-d" id="next" aria-label="Jour suivant">›</button>
+  </header>
+  <main id="main"></main>
+  <nav id="nav"></nav>
+  <div class="sheet" id="sheet" hidden><div class="sh" id="sh" role="dialog" aria-modal="true"></div></div>
+  <div class="toast" id="toast" hidden></div>
+</div>
+<script src="vendor/html5-qrcode.min.js"></script>
+<script src="foods.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
