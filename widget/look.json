@@ -1,0 +1,16 @@
+{
+  "level": 3,
+  "ownLook": true,
+  "use": "personal",
+  "core": "kcal left today (base + watch activity - deficit - eaten), protein/carbs/fat vs goals, buttons to add food and activity kcal, undo, 7-day history",
+  "asked": "the mockup they approved: same colors as their Macros web app: dark ground, orange #ff5a36, protein orange, carbs yellow, fat blue; ring of kcal, bars of macros, meals with plus",
+  "theme": false,
+  "build": "water",
+  "things": ["plate", "nutrition facts label", "kitchen scale dial", "fuel gauge", "fork and knife", "activity ring"],
+  "ideas": [
+    {"name": "Orange kcal ring", "body": "dark card, one thick orange ring of kcal eaten vs daily goal, the remaining number in its middle", "holds": "ring = share of goal eaten, center = kcal left, 3 thin bars = P/G/L grams vs goal", "detail": "no meals list in small/medium", "own": false, "ground": "#17191c #202328 #ff5a36 #f5b301 #3d7cf0, dark twin same", "type": "rounded", "rows": "macro name left, grams/goal right, thin colored bar under", "fit": 5, "calm": false},
+    {"name": "Nutrition label", "body": "white card styled as a food label: thick black rules, bold kcal line, macro rows with percent", "holds": "Calories line = left, rows = P/G/L grams and % of goal", "detail": "no ring", "own": false, "ground": "#ffffff #17191c #62666d #ff5a36, dark #16181b", "type": "default", "rows": "label rows separated by rules", "fit": 2, "calm": false},
+    {"name": "Plate split", "body": "a round plate divided into three wedges whose sizes are grams of P/G/L eaten", "holds": "plate wedges = macro shares, number beside = kcal left", "detail": "no goal bars", "own": false, "ground": "#f4f2ee #17191c #ff5a36 #f5b301 #3d7cf0, dark #16181b", "type": "rounded", "rows": "legend dots", "fit": 3, "calm": false},
+    {"name": "Calm white card", "body": "white card, ink number of kcal left, gray caption, one orange bar of the day", "holds": "big number = kcal left, orange bar = share of goal", "detail": "macros as gray text only", "own": false, "ground": "#ffffff #17191c #62666d #ff5a36, dark #16181b", "type": "default", "rows": "plain text rows", "fit": 3, "calm": true}
+  ]
+}
